@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+.venv
+.aws
+.codex
+# Native build outputs
+/bin/
+.sconsign.dblite
+/src/*.os
+/src/*.obj
+/src/*.o
+
+# Local CMake tools and build trees
+/.venv/
+/build/
